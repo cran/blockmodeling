@@ -1,8 +1,8 @@
 Package: blockmodeling
 Type: Package
 Title: Generalized and Classical Blockmodeling of Valued Networks
-Version: 1.1.8
-Date: 2025-07-25
+Version: 1.1.9
+Date: 2026-11-27
 Imports: stats, methods, Matrix, parallel
 Suggests: sna, doRNG, doParallel, foreach
 Depends: R (>= 2.10)
@@ -17,8 +17,8 @@ License: GPL (>= 2)
 Encoding: UTF-8
 RoxygenNote: 7.3.2
 NeedsCompilation: yes
-Packaged: 2025-07-25 09:44:14 UTC; zibernaa
+Packaged: 2026-11-27 12:43:32 UTC; root
 Author: Aleš Žiberna [aut, cre],
   Marjan Cugmas [ctb]
 Repository: CRAN
-Date/Publication: 2025-07-25 10:40:02 UTC
+Date/Publication: 2026-11-27 15:20:02 UTC
